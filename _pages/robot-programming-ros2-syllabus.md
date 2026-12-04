@@ -21,6 +21,7 @@ Read the course materials in the following order:
 | 3 | Python Basics for ROS 2 | Sensor readings, Python functions and classes, and a ROS 2 subscriber node. | [PDF](/courses/robot-programming-ros2/materials/python_basics.pdf) |
 | 4 | ROS 2 Packages and Turtlesim | Creating ROS 2 packages and working with Turtlesim. | [PDF](/courses/robot-programming-ros2/materials/ros2_packages_turtlesim.pdf) |
 | 5 | ROS 2 Introduction: Andino Lab | Docker setup, Gazebo simulation, topics, camera visualization in RViz, and TF coordinate frames. | [PDF](/courses/robot-programming-ros2/materials/ros2_introduction.pdf) |
+| 6 | SLAM and Navigation Demo | Mapping and navigation demonstration in ROS 2. | [PDF](/courses/robot-programming-ros2/materials/slam_navigation_demo.pdf) |
 
 ## Course information
 
